@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarXTest", "CarXTest.csproj", "{56e1ff76-fd22-2c74-b30c-8c9582bcfbac}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{cce7d9cb-3fc1-11fc-59e7-24324fcc6720}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarXTest.Tests.Editor", "CarXTest.Tests.Editor.csproj", "{d504a17a-b4ff-ade4-7976-27d81468dee5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{4f6fccd6-23d7-9341-2459-5fd154d164a5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56e1ff76-fd22-2c74-b30c-8c9582bcfbac}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56e1ff76-fd22-2c74-b30c-8c9582bcfbac}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{cce7d9cb-3fc1-11fc-59e7-24324fcc6720}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{cce7d9cb-3fc1-11fc-59e7-24324fcc6720}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{d504a17a-b4ff-ade4-7976-27d81468dee5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{d504a17a-b4ff-ade4-7976-27d81468dee5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4f6fccd6-23d7-9341-2459-5fd154d164a5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4f6fccd6-23d7-9341-2459-5fd154d164a5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
